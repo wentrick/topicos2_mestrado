@@ -71,7 +71,7 @@ ggsave("fig_poder.png", width = 7, height = 4, dpi = 150)
 
 # Amostra da base gerada sob H0 (p0 = 0.7): esperado vs 5 tabelas simuladas
 set.seed(1)
-pi0_ex <- tgeom(0.7, M)
+pi0_ex <- tgeom(0.9, M)
 ex <- rmultinom(5, n, pi0_ex); colnames(ex) <- paste0("sim", 1:5)
 base_exemplo <- tibble(categoria = 0:(M - 1),
                        pi0 = round(pi0_ex, 5),
